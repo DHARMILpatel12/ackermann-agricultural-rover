@@ -1,0 +1,19 @@
+digraph G {
+"base_link" -> "CAMERA_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"odom" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 30.833\nBuffer length: 1.2\nMost recent transform: 7.93\nOldest transform: 6.73\n"];
+"base_link" -> "GPS_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "IMU_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "LIDAR_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"CAMERA_LINK" -> "camera_optical_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "BL_WHEEL_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.714\nBuffer length: 1.4\nMost recent transform: 7.9\nOldest transform: 6.5\n"];
+"base_link" -> "BR_WHEEL_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.714\nBuffer length: 1.4\nMost recent transform: 7.9\nOldest transform: 6.5\n"];
+"base_link" -> "FL_STEERING_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.714\nBuffer length: 1.4\nMost recent transform: 7.9\nOldest transform: 6.5\n"];
+"FL_STEERING_LINK" -> "FL_WHEEL_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.714\nBuffer length: 1.4\nMost recent transform: 7.9\nOldest transform: 6.5\n"];
+"base_link" -> "FR_STEERING_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.714\nBuffer length: 1.4\nMost recent transform: 7.9\nOldest transform: 6.5\n"];
+"FR_STEERING_LINK" -> "FR_WHEEL_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.714\nBuffer length: 1.4\nMost recent transform: 7.9\nOldest transform: 6.5\n"];
+"map" -> "odom"[label=" Broadcaster: default_authority\nAverage rate: 30.952\nBuffer length: 0.84\nMost recent transform: 7.93\nOldest transform: 7.09\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1775669584.175723"[ shape=plaintext ] ;
+}->"map";
+}

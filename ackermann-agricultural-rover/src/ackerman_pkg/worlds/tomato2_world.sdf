@@ -1,0 +1,1335 @@
+<sdf version='1.9'>
+  <world name='field'>
+    <physics name='1ms' type='ignored'>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+
+  <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <world_frame_orientation>ENU</world_frame_orientation>
+      <latitude_deg>23.0225</latitude_deg> <longitude_deg>72.5714</longitude_deg>
+      <elevation>0</elevation>
+       <heading_deg>0</heading_deg>
+  </spherical_coordinates>
+    <plugin name='ignition::gazebo::systems::Physics' filename='ignition-gazebo-physics-system'/>
+    <plugin name='ignition::gazebo::systems::UserCommands' filename='ignition-gazebo-user-commands-system'/>
+    <plugin name='ignition::gazebo::systems::SceneBroadcaster' filename='ignition-gazebo-scene-broadcaster-system'/>
+    <plugin name='ignition::gazebo::systems::Sensors' filename='ignition-gazebo-sensors-system'>
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <scene>
+      <ambient>1 1 1 1</ambient>
+      <background>0.8 0.8 0.8 1</background>
+      <shadows>true</shadows>
+    </scene>
+    <gravity>0 0 -9.8</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type='adiabatic'/>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/ground</uri>
+      <name>ground</name>
+      <pose>5 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_2</uri>
+      <name>tomato_2</name>
+      <pose>8.04683 9.8982 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3</name>
+      <pose>9.89892 9.87429 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/ground</uri>
+      <name>ground_1</name>
+      <pose>4.89679 -14.5641 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/ground</uri>
+      <name>ground_2</name>
+      <pose>-14.9453 -14.4691 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/ground</uri>
+      <name>ground_3</name>
+      <pose>-14.8017 5.16891 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_1</name>
+      <pose>10.1128 8.9299 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_2</name>
+      <pose>10.061 7.98095 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_3</name>
+      <pose>10.0218 6.98986 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_4</name>
+      <pose>9.96179 5.96042 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_5</name>
+      <pose>10.006 4.9858 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_6</name>
+      <pose>9.99514 3.97682 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_7</name>
+      <pose>10.005 2.92872 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_8</name>
+      <pose>10.0535 1.97535 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_9</name>
+      <pose>10.0172 0.955974 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_10</name>
+      <pose>9.97545 0.014565 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_11</name>
+      <pose>10.0021 -0.990675 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_12</name>
+      <pose>10.0087 -2.01533 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_13</name>
+      <pose>10.0447 -2.99127 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_14</name>
+      <pose>10.057 -4.03312 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_15</name>
+      <pose>9.98979 -5.01853 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_16</name>
+      <pose>10.072 -5.99923 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_17</name>
+      <pose>10.0235 -7.00566 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_18</name>
+      <pose>10.015 -7.98237 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_19</name>
+      <pose>10.0774 -9.00906 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_20</name>
+      <pose>10.0498 -10.018 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_21</name>
+      <pose>8.01028 9.01905 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_22</name>
+      <pose>8.03653 7.98285 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_23</name>
+      <pose>8.05499 6.98833 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_24</name>
+      <pose>7.99451 6.00495 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_25</name>
+      <pose>8.06111 4.97427 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_26</name>
+      <pose>8.00664 3.98806 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_27</name>
+      <pose>8.05119 3.00008 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_28</name>
+      <pose>8.08919 2.00066 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_29</name>
+      <pose>8.01477 1.00147 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_30</name>
+      <pose>7.97273 0.012392 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_31</name>
+      <pose>8.03976 -1.00154 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_32</name>
+      <pose>8.04904 -2.01169 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_33</name>
+      <pose>8.01569 -2.98833 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_34</name>
+      <pose>7.99657 -3.99699 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_35</name>
+      <pose>7.99479 -5.00102 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_36</name>
+      <pose>7.98753 -5.99693 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_37</name>
+      <pose>8.00123 -7.00262 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_38</name>
+      <pose>7.99362 -8.00477 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_39</name>
+      <pose>7.99109 -9.02032 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_40</name>
+      <pose>8.03975 -10.0032 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_41</name>
+      <pose>6.00085 -9.98475 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_42</name>
+      <pose>6.00083 -8.99051 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_43</name>
+      <pose>5.99606 -8.00422 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_44</name>
+      <pose>5.99704 -7.00219 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_45</name>
+      <pose>6.00629 -5.99919 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_46</name>
+      <pose>6.07269 -5.02549 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_47</name>
+      <pose>6.00331 -3.99816 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_48</name>
+      <pose>6.03844 -3.00718 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_49</name>
+      <pose>5.99908 -1.99674 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_50</name>
+      <pose>5.98177 9.92409 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_51</name>
+      <pose>6.03699 8.98146 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_52</name>
+      <pose>5.99661 8.00286 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_53</name>
+      <pose>5.99785 6.99883 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_54</name>
+      <pose>6.02074 5.98092 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_55</name>
+      <pose>6.01663 4.98929 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_56</name>
+      <pose>5.99047 4.00573 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_57</name>
+      <pose>5.99216 2.99921 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_58</name>
+      <pose>6.00622 2.00008 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_59</name>
+      <pose>5.9867 0.991237 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_60</name>
+      <pose>5.98684 0.002038 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_61</name>
+      <pose>5.97785 -0.995969 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_62</name>
+      <pose>3.9995 9.97368 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_63</name>
+      <pose>4.01152 9.00752 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_64</name>
+      <pose>3.9707 8.00158 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_65</name>
+      <pose>4.06438 6.95899 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_66</name>
+      <pose>4.00836 5.99641 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_67</name>
+      <pose>4.00654 5.0058 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_68</name>
+      <pose>4.00764 4.00703 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_69</name>
+      <pose>4.03442 2.99683 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_70</name>
+      <pose>4.00351 1.99318 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_71</name>
+      <pose>3.99092 0.99566 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_72</name>
+      <pose>4.02777 0.009548 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_73</name>
+      <pose>4.03856 -1.00156 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_74</name>
+      <pose>3.95105 -1.99856 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_75</name>
+      <pose>4.01681 -3.01512 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_76</name>
+      <pose>4.02085 -3.98794 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_77</name>
+      <pose>4.07297 -5.01771 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_78</name>
+      <pose>4.03811 -5.99658 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_79</name>
+      <pose>4.04704 -7.00971 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_80</name>
+      <pose>4.03235 -8.0013 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_81</name>
+      <pose>4.01057 -9.00008 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_82</name>
+      <pose>3.99621 -9.99529 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_83</name>
+      <pose>1.99263 9.93691 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_84</name>
+      <pose>2.03335 8.93297 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_85</name>
+      <pose>2.03334 8.03508 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_86</name>
+      <pose>1.87363 7.05953 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_87</name>
+      <pose>1.43607 6.22024 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_88</name>
+      <pose>0.997222 5.00543 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_89</name>
+      <pose>0.600592 3.54608 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_90</name>
+      <pose>0.24907 1.67382 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_91</name>
+      <pose>-0.375031 -0.01018 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_92</name>
+      <pose>-1.02439 -2.05451 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_93</name>
+      <pose>-1.56627 -4.06751 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_94</name>
+      <pose>-1.8924 -6.37846 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_95</name>
+      <pose>-0.389655 -1.30478 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_96</name>
+      <pose>-1.28885 -3.08015 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_97</name>
+      <pose>-1.70741 -5.61696 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_98</name>
+      <pose>-1.68626 -8.6272 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_99</name>
+      <pose>-1.73171 -9.96424 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_100</name>
+      <pose>-4.06991 -9.81258 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_101</name>
+      <pose>-4.21876 -8.98285 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_102</name>
+      <pose>-4.24335 -8.00634 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_103</name>
+      <pose>-4.26352 -6.88642 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_104</name>
+      <pose>-4.41674 -5.94703 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_105</name>
+      <pose>-4.38348 -4.92101 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_106</name>
+      <pose>-1.75493 -7.5394 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_107</name>
+      <pose>0.06344 9.99935 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_108</name>
+      <pose>0.068886 9.08233 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_109</name>
+      <pose>-0.084042 8.09933 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_110</name>
+      <pose>-0.171175 6.96659 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_111</name>
+      <pose>-0.436989 5.8412 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_112</name>
+      <pose>-1.47019 4.07588 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_113</name>
+      <pose>-2.0787 3.04467 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_114</name>
+      <pose>-3.05489 0.659405 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_115</name>
+      <pose>-2.54937 1.98047 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_116</name>
+      <pose>-0.982875 4.99296 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_117</name>
+      <pose>-3.11736 -0.072428 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_118</name>
+      <pose>-3.39352 -1.07836 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_119</name>
+      <pose>-3.68328 -2.24782 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_120</name>
+      <pose>-3.94375 -3.53295 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_121</name>
+      <pose>-0.010685 0.758373 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_122</name>
+      <pose>0.430844 2.50767 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_123</name>
+      <pose>-1.99273 9.95843 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_124</name>
+      <pose>-1.90866 8.96726 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_125</name>
+      <pose>-1.98976 7.96701 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_126</name>
+      <pose>-2.24165 6.93144 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_127</name>
+      <pose>-2.5582 5.9591 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_128</name>
+      <pose>-3.01549 5.05474 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_129</name>
+      <pose>-3.7388 3.59379 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_130</name>
+      <pose>-4.40626 2.3178 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_131</name>
+      <pose>-4.79724 1.05976 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_132</name>
+      <pose>-4.9837 -0.092886 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_133</name>
+      <pose>-5.19129 -1.19469 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_134</name>
+      <pose>-5.46167 -2.09703 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_135</name>
+      <pose>-5.78212 -3.09029 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_136</name>
+      <pose>-5.89968 -4.10158 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_137</name>
+      <pose>-6.02841 -5.17363 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_138</name>
+      <pose>-6.05169 -6.00237 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_139</name>
+      <pose>-6.00416 -7.02538 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_140</name>
+      <pose>-5.95012 -8.13713 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_141</name>
+      <pose>-5.90767 -8.94389 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_142</name>
+      <pose>-5.88873 -10.0463 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_143</name>
+      <pose>-4.01671 9.96295 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_144</name>
+      <pose>-4.0687 8.46857 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_145</name>
+      <pose>-4.09378 6.70449 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_146</name>
+      <pose>-4.67872 5.18775 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_147</name>
+      <pose>-5.07226 3.94816 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_148</name>
+      <pose>-5.59402 2.95488 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_149</name>
+      <pose>-6.12282 1.45989 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_150</name>
+      <pose>-6.36974 0.011803 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_151</name>
+      <pose>-6.87544 -0.997908 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_152</name>
+      <pose>-7.12547 -2.07206 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_153</name>
+      <pose>-7.13665 -3.37046 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_154</name>
+      <pose>-6.99287 -4.25125 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_155</name>
+      <pose>-7.16087 -5.07448 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_156</name>
+      <pose>-7.16734 -5.96889 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_157</name>
+      <pose>-7.09298 -7.03248 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_158</name>
+      <pose>-7.12463 -8.10396 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_159</name>
+      <pose>-7.04732 -9.07234 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_160</name>
+      <pose>-7.16569 -9.99958 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_161</name>
+      <pose>-10.0363 10.1216 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_162</name>
+      <pose>-10.1597 9.08766 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_163</name>
+      <pose>-10.007 7.01764 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_164</name>
+      <pose>-10.0303 6.07552 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_165</name>
+      <pose>-9.99628 4.34036 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_166</name>
+      <pose>-9.92319 2.9361 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_167</name>
+      <pose>-9.92276 1.93364 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_168</name>
+      <pose>-9.91627 -1.06988 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_169</name>
+      <pose>-9.89343 0.238713 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_170</name>
+      <pose>-9.81734 -2.69546 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_171</name>
+      <pose>-9.84455 -3.66386 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_172</name>
+      <pose>-9.97488 -4.25972 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_173</name>
+      <pose>-9.80891 -5.88567 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_174</name>
+      <pose>-9.85665 -7.02155 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_175</name>
+      <pose>-9.87407 -7.94173 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_176</name>
+      <pose>-9.71733 -10.0999 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_177</name>
+      <pose>-11.3555 10.1061 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_178</name>
+      <pose>-11.3748 9.07654 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_179</name>
+      <pose>-11.3701 7.1412 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_180</name>
+      <pose>-11.4285 6.1212 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_181</name>
+      <pose>-11.4616 4.46855 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_182</name>
+      <pose>-11.2575 3.02177 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_183</name>
+      <pose>-11.2614 2.01589 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_184</name>
+      <pose>-11.1288 0.295528 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_185</name>
+      <pose>-11.1243 -1.05441 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_186</name>
+      <pose>-11.0556 -2.65617 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_187</name>
+      <pose>-11.1017 -3.57245 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_188</name>
+      <pose>-11.0274 -4.20937 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_189</name>
+      <pose>-11.0279 -5.74646 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_190</name>
+      <pose>-11.0844 -6.9552 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_191</name>
+      <pose>-11.0302 -8.04549 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_192</name>
+      <pose>-10.871 -10.0828 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_193</name>
+      <pose>-13.1917 10.0441 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_194</name>
+      <pose>-13.0492 8.60163 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_195</name>
+      <pose>-13.1052 7.85664 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_196</name>
+      <pose>-12.9993 6.41297 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_197</name>
+      <pose>-12.8379 5.4927 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_198</name>
+      <pose>-12.9028 4.52947 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_199</name>
+      <pose>-12.7539 2.67811 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_200</name>
+      <pose>-12.7195 1.53118 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_201</name>
+      <pose>-12.5948 0.409863 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_202</name>
+      <pose>-12.2818 -1.21522 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_203</name>
+      <pose>-12.1553 -3.00155 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_204</name>
+      <pose>-12.1484 -4.72443 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_205</name>
+      <pose>-12.0745 -6.29475 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_206</name>
+      <pose>-11.9507 -8.43874 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_207</name>
+      <pose>-11.783 -10.2938 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_208</name>
+      <pose>-15.3884 10.1893 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_209</name>
+      <pose>-15.9334 8.19105 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_210</name>
+      <pose>-15.661 9.22122 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_211</name>
+      <pose>-16.2244 7.30482 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_212</name>
+      <pose>-16.4796 6.14197 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_213</name>
+      <pose>-16.8252 4.90079 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_214</name>
+      <pose>-16.9455 3.56523 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_215</name>
+      <pose>-16.9508 2.45514 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_216</name>
+      <pose>-16.8713 1.05573 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_217</name>
+      <pose>-16.7554 -0.355156 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_218</name>
+      <pose>-16.4192 -1.96595 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_219</name>
+      <pose>-16.1158 -3.64781 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_220</name>
+      <pose>-15.7093 -5.35433 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_221</name>
+      <pose>-15.478 -6.46365 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_222</name>
+      <pose>-14.828 -8.45615 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_223</name>
+      <pose>-14.382 -10.5449 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_224</name>
+      <pose>-18.7511 10.5588 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_225</name>
+      <pose>-18.7332 9.23024 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_226</name>
+      <pose>-18.7068 7.95861 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_227</name>
+      <pose>-18.7751 6.35965 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_228</name>
+      <pose>-18.842 4.81207 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_229</name>
+      <pose>-18.6151 3.12281 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_230</name>
+      <pose>-18.5536 1.3615 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_231</name>
+      <pose>-18.3676 -0.596806 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_232</name>
+      <pose>-18.6031 -1.90688 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_233</name>
+      <pose>-18.5364 -3.5797 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_234</name>
+      <pose>-18.3868 -5.49807 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_235</name>
+      <pose>-18.3214 -6.8705 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_236</name>
+      <pose>-18.1695 -8.84922 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_237</name>
+      <pose>-18.0952 -10.6296 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_238</name>
+      <pose>-21.8504 -10.8882 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_239</name>
+      <pose>-21.3539 -9.10777 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_240</name>
+      <pose>-21.0705 -7.15237 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_241</name>
+      <pose>-20.8988 -5.82864 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_242</name>
+      <pose>-20.7213 -4.00303 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_243</name>
+      <pose>-20.5601 -2.34723 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_244</name>
+      <pose>-20.8388 -0.414378 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_245</name>
+      <pose>-20.8974 0.890136 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_246</name>
+      <pose>-20.901 2.52841 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_247</name>
+      <pose>-21.2279 4.67909 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_248</name>
+      <pose>-21.7948 6.48559 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_249</name>
+      <pose>-21.9011 8.08918 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_250</name>
+      <pose>-22.1911 9.61726 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/dharmil/my_robot_ws/src/ackerman_pkg/models/tomato_field_mini/tomato_3</uri>
+      <name>tomato_3_251</name>
+      <pose>-22.6548 10.5779 0 0 -0 0</pose>
+    </include>
+    <light name='sun' type='directional'>
+      <pose>0 0 10 0 -0 0</pose>
+      <cast_shadows>true</cast_shadows>
+      <intensity>1</intensity>
+      <direction>-0.5 0.1 -0.9</direction>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.8 0.8 0.8 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <linear>0.01</linear>
+        <constant>0.90000000000000002</constant>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <spot>
+        <inner_angle>0</inner_angle>
+        <outer_angle>0</outer_angle>
+        <falloff>0</falloff>
+      </spot>
+    </light>
+  </world>
+</sdf>

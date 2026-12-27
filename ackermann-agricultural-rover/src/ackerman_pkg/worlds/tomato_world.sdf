@@ -1,0 +1,92 @@
+<sdf version='1.9'>
+  <world name='field'>
+    <physics name='1ms' type='ignored'>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+    <plugin name='ignition::gazebo::systems::Physics' filename='ignition-gazebo-physics-system'/>
+    <plugin name='ignition::gazebo::systems::UserCommands' filename='ignition-gazebo-user-commands-system'/>
+    <plugin name='ignition::gazebo::systems::SceneBroadcaster' filename='ignition-gazebo-scene-broadcaster-system'/>
+    <plugin name='ignition::gazebo::systems::Sensors' filename='ignition-gazebo-sensors-system'>
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <scene>
+      <ambient>1 1 1 1</ambient>
+      <background>0.8 0.8 0.8 1</background>
+      <shadows>true</shadows>
+    </scene>
+    <gravity>0 0 -9.8</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type='adiabatic'/>
+    <include>
+      <uri>file://ground</uri>
+      <name>ground</name>
+      <pose>5 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://tomato_0</uri>
+      <name>tomato_0</name>
+      <pose>0 0 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://tomato_1</uri>
+      <name>tomato_1</name>
+      <pose>0 0.9 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://tomato_2</uri>
+      <name>tomato_2</name>
+      <pose>2 0 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://tomato_3</uri>
+      <name>tomato_3</name>
+      <pose>2 0.9 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://ground</uri>
+      <name>ground_1</name>
+      <pose>4.89679 -14.5641 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://ground</uri>
+      <name>ground_2</name>
+      <pose>-14.9453 -14.4691 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://ground</uri>
+      <name>ground_3</name>
+      <pose>-14.8017 5.16891 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://ground</uri>
+      <name>ground_4</name>
+      <pose>-34.233 -14.4215 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file://ground</uri>
+      <name>ground_5</name>
+      <pose>-34.2714 5.13579 0 0 -0 0</pose>
+    </include>
+    <light name='sun' type='directional'>
+      <pose>0 0 10 0 -0 0</pose>
+      <cast_shadows>true</cast_shadows>
+      <intensity>1</intensity>
+      <direction>-0.5 0.1 -0.9</direction>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.8 0.8 0.8 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <linear>0.01</linear>
+        <constant>0.90000000000000002</constant>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <spot>
+        <inner_angle>0</inner_angle>
+        <outer_angle>0</outer_angle>
+        <falloff>0</falloff>
+      </spot>
+    </light>
+  </world>
+</sdf>

@@ -1,0 +1,20 @@
+digraph G {
+"base_link" -> "CAMERA_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"odom" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 30.769\nBuffer length: 1.56\nMost recent transform: 5.99\nOldest transform: 4.43\n"];
+"base_link" -> "GPS_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "IMU_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "LIDAR_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"odom" -> "base_footprint"[label=" Broadcaster: default_authority\nAverage rate: 50.633\nBuffer length: 1.58\nMost recent transform: 5.984\nOldest transform: 4.404\n"];
+"CAMERA_LINK" -> "camera_optical_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"map" -> "odom"[label=" Broadcaster: default_authority\nAverage rate: 30.573\nBuffer length: 1.57\nMost recent transform: 5.98\nOldest transform: 4.41\n"];
+"base_link" -> "BL_WHEEL_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.667\nBuffer length: 1.5\nMost recent transform: 6.0\nOldest transform: 4.5\n"];
+"base_link" -> "BR_WHEEL_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.667\nBuffer length: 1.5\nMost recent transform: 6.0\nOldest transform: 4.5\n"];
+"base_link" -> "FL_STEERING_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.667\nBuffer length: 1.5\nMost recent transform: 6.0\nOldest transform: 4.5\n"];
+"FL_STEERING_LINK" -> "FL_WHEEL_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.667\nBuffer length: 1.5\nMost recent transform: 6.0\nOldest transform: 4.5\n"];
+"base_link" -> "FR_STEERING_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.667\nBuffer length: 1.5\nMost recent transform: 6.0\nOldest transform: 4.5\n"];
+"FR_STEERING_LINK" -> "FR_WHEEL_LINK"[label=" Broadcaster: default_authority\nAverage rate: 10.667\nBuffer length: 1.5\nMost recent transform: 6.0\nOldest transform: 4.5\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1775661042.2758305"[ shape=plaintext ] ;
+}->"map";
+}

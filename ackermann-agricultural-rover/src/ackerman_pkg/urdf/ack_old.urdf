@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="ackerman_2">
+  <link
+    name="base_footprint">
+  </link>
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0068556 -0.0010282 0.040021"
+        rpy="0 0 0" />
+      <mass
+        value="0.89808" />
+      <inertia
+        ixx="0.00053691"
+        ixy="2.6041E-05"
+        ixz="3.1514E-06"
+        iyy="0.0027908"
+        iyz="5.349E-08"
+        izz="0.0032168" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/base_link.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/base_link.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_joint"
+    type="fixed">
+    <origin
+      xyz="-0.0061208 0 0.0693"
+      rpy="0 0 0" />
+    <parent
+      link="base_footprint" />
+    <child
+      link="base_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="FL_STEERING_LINK">
+    <inertial>
+      <origin
+        xyz="-0.0044456 0.0030614 -2.3574E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.0022023" />
+      <inertia
+        ixx="1.4271E-07"
+        ixy="-7.9601E-08"
+        ixz="1.5243E-13"
+        iyy="2.7839E-07"
+        iyz="-5.5869E-13"
+        izz="2.924E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/FL_STEERING_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/FL_STEERING_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FL_STEERING_JOINT"
+    type="revolute">
+    <origin
+      xyz="0.091708 0.0542 -0.039304"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FL_STEERING_LINK" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.5236"
+      upper="0.5236"
+      effort="10"
+      velocity="1.5" />
+  </joint>
+  <link
+    name="FL_WHEEL_LINK">
+    <inertial>
+      <origin
+        xyz="0.00018499 -0.015999 -3.284E-13"
+        rpy="0 0 0" />
+      <mass
+        value="0.090478" />
+      <inertia
+        ixx="2.808E-05"
+        ixy="-1.461E-07"
+        ixz="1.9851E-19"
+        iyy="4.0713E-05"
+        iyz="-1.725E-17"
+        izz="2.8078E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/FL_WHEEL_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/FL_WHEEL_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FL_WHEEL_JOINT"
+    type="continuous">
+    <origin
+      xyz="0 0.044648 0"
+      rpy="0 0 0" />
+    <parent
+      link="FL_STEERING_LINK" />
+    <child
+      link="FL_WHEEL_LINK" />
+    <axis
+      xyz="0 1 0" />
+    <dynamics damping="0.0" friction="0.0"/>
+  </joint>
+  <link
+    name="FR_STEERING_LINK">
+    <inertial>
+      <origin
+        xyz="-0.0044456 -0.0030614 1.1081E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.0022023" />
+      <inertia
+        ixx="1.4271E-07"
+        ixy="7.96E-08"
+        ixz="5.0438E-14"
+        iyy="2.7839E-07"
+        iyz="-1.6395E-13"
+        izz="2.924E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/FR_STEERING_LINK.STL"   />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/FR_STEERING_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FR_STEERING_JOINT"
+    type="revolute">
+    <origin
+      xyz="0.090431 -0.056312 -0.039304"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="FR_STEERING_LINK" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.5236"
+      upper="0.5236"
+      effort="10"
+      velocity="1.5" />
+  </joint>
+  <link
+    name="FR_WHEEL_LINK">
+    <inertial>
+      <origin
+        xyz="0.00018499 0.015999 3.1086E-15"
+        rpy="0 0 0" />
+      <mass
+        value="0.090478" />
+      <inertia
+        ixx="2.808E-05"
+        ixy="1.461E-07"
+        ixz="2.4033E-20"
+        iyy="4.0713E-05"
+        iyz="2.5641E-18"
+        izz="2.8078E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/FR_WHEEL_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/FR_WHEEL_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="FR_WHEEL_JOINT"
+    type="continuous">
+    <origin
+      xyz="0 -0.044648 0"
+      rpy="0 0 0" />
+    <parent
+      link="FR_STEERING_LINK" />
+    <child
+      link="FR_WHEEL_LINK" />
+    <axis
+      xyz="0 1 0" />
+    <dynamics damping="0.0" friction="0.0"/>
+  </joint>
+  <link
+    name="BL_WHEEL_LINK">
+    <inertial>
+      <origin
+        xyz="0.00018499 -0.015999 3.5527E-15"
+        rpy="0 0 0" />
+      <mass
+        value="0.090478" />
+      <inertia
+        ixx="2.808E-05"
+        ixy="-1.461E-07"
+        ixz="3.6367E-20"
+        iyy="4.0713E-05"
+        iyz="-2.8494E-18"
+        izz="2.8078E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/BL_WHEEL_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/BL_WHEEL_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BL_WHEEL_JOINT"
+    type="continuous">
+    <origin
+      xyz="-0.079291 0.10191 -0.036663"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="BL_WHEEL_LINK" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="BR_WHEEL_LINK">
+    <inertial>
+      <origin
+        xyz="0.00018499 0.015999 -4.6096E-13"
+        rpy="0 0 0" />
+      <mass
+        value="0.090478" />
+      <inertia
+        ixx="2.808E-05"
+        ixy="1.461E-07"
+        ixz="-4.2496E-18"
+        iyy="4.0713E-05"
+        iyz="-3.6747E-16"
+        izz="2.8078E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/BR_WHEEL_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/BR_WHEEL_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="BR_WHEEL_JOINT"
+    type="continuous">
+    <origin
+      xyz="-0.081626 -0.10005 -0.036663"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="BR_WHEEL_LINK" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="LIDAR_LINK">
+    <inertial>
+      <origin
+        xyz="0.0012332 0.00013829 -0.010655"
+        rpy="0 0 0" />
+      <mass
+        value="0.18368" />
+      <inertia
+        ixx="6.732E-05"
+        ixy="3.5606E-07"
+        ixz="1.6764E-08"
+        iyy="6.7746E-05"
+        iyz="2.9724E-08"
+        izz="0.000122" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/LIDAR_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/LIDAR_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="LIDAR_JOINT"
+    type="fixed">
+    <origin
+      xyz="0.087991 -0.0012781 0.075842"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="LIDAR_LINK" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="CAMERA_LINK">
+    <inertial>
+      <origin
+        xyz="-0.012806 5.8727E-05 8.2708E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.054864" />
+      <inertia
+        ixx="6.9174E-05"
+        ixy="-1.0141E-08"
+        ixz="-2.9053E-08"
+        iyy="4.1523E-06"
+        iyz="3.1127E-09"
+        izz="6.6015E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/CAMERA_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/CAMERA_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="CAMERA_JOINT"
+    type="fixed">
+    <origin
+      xyz="0.1459 -0.0011896 0.3"
+      rpy="0 0.3 0" /> 
+    <parent
+      link="base_link" />
+    <child
+      link="CAMERA_LINK" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="GPS_LINK">
+    <inertial>
+      <origin
+        xyz="-0.00026959 0.00020296 -0.0072601"
+        rpy="0 0 0" />
+      <mass
+        value="0.017292" />
+      <inertia
+        ixx="4.4896E-06"
+        ixy="7.7648E-09"
+        ixz="-2.1068E-08"
+        iyy="5.2925E-06"
+        iyz="-6.1859E-10"
+        izz="9.6082E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/GPS_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/GPS_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="GPS_JOINT"
+    type="fixed">
+    <origin
+      xyz="0.01324 -0.0055071 0.22287"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="GPS_LINK" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="IMU_LINK">
+    <inertial>
+      <origin
+        xyz="-0.018472 7.0083E-05 -0.0085647"
+        rpy="0 0 0" />
+      <mass
+        value="0.075829" />
+      <inertia
+        ixx="1.2861E-05"
+        ixy="-1.885E-07"
+        ixz="8.4179E-07"
+        iyy="3.924E-05"
+        iyz="-5.4732E-08"
+        izz="4.821E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/IMU_LINK.STL"  />
+          
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ackerman_pkg/meshes/old/visual/IMU_LINK.STL"  />
+          
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="IMU_JOINT"
+    type="fixed">
+    <origin
+      xyz="-0.0061745 -0.0024136 0.06344"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="IMU_LINK" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+
+
+    <gazebo>
+    <plugin filename="libignition-gazebo-ackermann-steering-system.so" name="ignition::gazebo::systems::AckermannSteering">
+      <!-- <left_joint>FL_WHEEL_JOINT</left_joint>
+      <right_joint>FR_WHEEL_JOINT</right_joint> -->
+      <left_steering_joint>FL_STEERING_JOINT</left_steering_joint>
+      <right_steering_joint>FR_STEERING_JOINT</right_steering_joint>
+      <left_joint>BL_WHEEL_JOINT</left_joint>
+      <right_joint>BR_WHEEL_JOINT</right_joint>
+      
+      <wheel_separation>0.11</wheel_separation> 
+      <wheel_radius>0.035</wheel_radius>       
+      <wheelbase>0.18</wheelbase>              
+      <topic>/cmd_vel</topic>
+      <odom_topic>/odom</odom_topic>
+      <tf_topic>/tf</tf_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_footprint</child_frame_id>
+    </plugin>
+
+    <plugin filename="libignition-gazebo-joint-state-publisher-system.so" name="ignition::gazebo::systems::JointStatePublisher">
+      <topic>/joint_states</topic>
+    </plugin>
+  </gazebo>
+
+  <gazebo reference="LIDAR_LINK">
+    <sensor name="gpu_lidar" type="gpu_lidar">
+      <pose>0 0 0 0 0 0</pose>
+      <always_on>1</always_on>
+      <visualize>true</visualize>
+      <update_rate>10</update_rate>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>640</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.14159</min_angle>
+            <max_angle>3.14159</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.1</min>
+          <max>12.0</max>
+        </range>
+      </lidar>
+      <topic>scan</topic> 
+      <ignition_frame_id>LIDAR_LINK</ignition_frame_id>
+    </sensor>
+  </gazebo>
+
+  <gazebo reference="CAMERA_LINK">
+    <sensor name="rgbd_camera" type="rgbd_camera">
+      <camera>
+        <horizontal_fov>1.50098</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>480</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.15</near>
+          <far>10.0</far>
+        </clip>
+      </camera>
+      <always_on>1</always_on>
+      <update_rate>30</update_rate>
+      <visualize>true</visualize>
+      <topic>camera</topic>
+      <gz_frame_id>CAMERA_LINK</gz_frame_id>
+      <ignition_frame_id>CAMERA_LINK</ignition_frame_id>
+    </sensor>
+  </gazebo>
+
+  <gazebo reference="IMU_LINK">
+    <sensor name="imu_sensor" type="imu">
+      <always_on>1</always_on>
+      <update_rate>100</update_rate>
+      <visualize>true</visualize>
+      <topic>imu</topic>
+      <ignition_frame_id>IMU_LINK</ignition_frame_id>
+    </sensor>
+  </gazebo>
+
+  <!-- <gazebo>
+    <plugin filename="libignition-gazebo-sensors-system.so" name="ignition::gazebo::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="libignition-gazebo-scene-broadcaster-system.so" name="ignition::gazebo::systems::SceneBroadcaster">
+    </plugin>
+    <plugin filename="libignition-gazebo-imu-system.so" name="ignition::gazebo::systems::Imu">
+    </plugin>
+  </gazebo>
+ -->
+
+
+</robot>

@@ -1,0 +1,70 @@
+# Simulation Clock
+- ros_topic_name: "/clock"
+  ign_topic_name: "/clock"
+  ros_type_name: "rosgraph_msgs/msg/Clock"
+  ign_type_name: "ignition.msgs.Clock"
+  direction: IGN_TO_ROS
+
+# Control & Odometry
+- ros_topic_name: "/cmd_vel"
+  ign_topic_name: "/cmd_vel"
+  ros_type_name: "geometry_msgs/msg/Twist"
+  ign_type_name: "ignition.msgs.Twist"
+  direction: ROS_TO_IGN
+
+- ros_topic_name: "/odom"
+  ign_topic_name: "/odom"
+  ros_type_name: "nav_msgs/msg/Odometry"
+  ign_type_name: "ignition.msgs.Odometry"
+  direction: IGN_TO_ROS
+
+- ros_topic_name: "/tf"
+  ign_topic_name: "/tf"
+  ros_type_name: "tf2_msgs/msg/TFMessage"
+  ign_type_name: "ignition.msgs.Pose_V"
+  direction: IGN_TO_ROS
+
+# 2D Lidar
+- ros_topic_name: "/scan"
+  ign_topic_name: "/scan"
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  ign_type_name: "ignition.msgs.LaserScan"
+  direction: IGN_TO_ROS
+
+# RGB-D Camera Components (The "Eyes" of the Rover)
+- ros_topic_name: "/camera/image_raw"
+  ign_topic_name: "/camera/image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  ign_type_name: "ignition.msgs.Image"
+  direction: IGN_TO_ROS
+
+- ros_topic_name: "/camera/depth"
+  ign_topic_name: "/camera/depth_image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  ign_type_name: "ignition.msgs.Image"
+  direction: IGN_TO_ROS
+
+- ros_topic_name: "/camera/camera_info"
+  ign_topic_name: "/camera/camera_info"
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  ign_type_name: "ignition.msgs.CameraInfo"
+  direction: IGN_TO_ROS
+
+- ros_topic_name: "/camera/points"
+  ign_topic_name: "/camera/points"
+  ros_type_name: "sensor_msgs/msg/PointCloud2"
+  ign_type_name: "ignition.msgs.PointCloudPacked"
+  direction: IGN_TO_ROS
+  
+# GPS (Optional for your 5m test, but good for thesis)
+- ros_topic_name: "/gps"
+  ign_topic_name: "/gps"
+  ros_type_name: "sensor_msgs/msg/NavSatFix"
+  ign_type_name: "ignition.msgs.NavSat"
+  direction: IGN_TO_ROS
+
+- ros_topic_name: "/imu"
+  gz_topic_name: "/imu"
+  ros_type_name: "sensor_msgs/msg/Imu"
+  gz_type_name: "ignition.msgs.IMU"
+  direction: GZ_TO_ROS

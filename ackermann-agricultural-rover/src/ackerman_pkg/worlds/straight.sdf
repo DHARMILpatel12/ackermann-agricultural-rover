@@ -1,0 +1,993 @@
+<sdf version='1.9'>
+  <world name='default'>
+    <physics name='1ms' type='ignored'>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+    <plugin name='ignition::gazebo::systems::Physics' filename='ignition-gazebo-physics-system'/>
+    <plugin name='ignition::gazebo::systems::Sensors' filename='ignition-gazebo-sensors-system'>
+      <render_engine>ogre</render_engine>
+    </plugin>
+    <plugin name='ignition::gazebo::systems::UserCommands' filename='ignition-gazebo-user-commands-system'/>
+    <plugin name='ignition::gazebo::systems::SceneBroadcaster' filename='ignition-gazebo-scene-broadcaster-system'/>
+    <scene>
+      <ambient>1 1 1 1</ambient>
+      <background>0.8 0.8 0.8 1</background>
+      <grid>true</grid>
+      <shadows>true</shadows>
+    </scene>
+    <gravity>0 0 -9.8</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type='adiabatic'/>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil</name>
+      <pose>-5.96193 5.0014 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/ground_plane</uri>
+      <name>ground_plane</name>
+      <pose>0 0 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1</name>
+      <pose>-7.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_2</name>
+      <pose>-6.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_3</name>
+      <pose>-6.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_4</name>
+      <pose>-5.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_5</name>
+      <pose>-5.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_6</name>
+      <pose>-4.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_7</name>
+      <pose>-4.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_8</name>
+      <pose>-3.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_9</name>
+      <pose>-3.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_10</name>
+      <pose>-2.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_11</name>
+      <pose>-2.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_12</name>
+      <pose>-1.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_13</name>
+      <pose>-1.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_14</name>
+      <pose>-0.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_15</name>
+      <pose>-0.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_16</name>
+      <pose>0.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_17</name>
+      <pose>0.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_18</name>
+      <pose>1.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_19</name>
+      <pose>1.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_20</name>
+      <pose>2.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_21</name>
+      <pose>2.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_22</name>
+      <pose>3.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_23</name>
+      <pose>3.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_24</name>
+      <pose>4.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_25</name>
+      <pose>4.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_26</name>
+      <pose>5.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_27</name>
+      <pose>5.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_28</name>
+      <pose>6.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_29</name>
+      <pose>6.75 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_30</name>
+      <pose>7.25 7 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_31</name>
+      <pose>-7.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_32</name>
+      <pose>-6.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_33</name>
+      <pose>-6.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_34</name>
+      <pose>-5.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_35</name>
+      <pose>-5.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_36</name>
+      <pose>-4.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_37</name>
+      <pose>-4.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_38</name>
+      <pose>-3.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_39</name>
+      <pose>-3.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_40</name>
+      <pose>-2.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_41</name>
+      <pose>-2.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_42</name>
+      <pose>-1.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_43</name>
+      <pose>-1.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_44</name>
+      <pose>-0.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_45</name>
+      <pose>-0.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_46</name>
+      <pose>0.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_47</name>
+      <pose>0.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_48</name>
+      <pose>1.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_49</name>
+      <pose>1.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_50</name>
+      <pose>2.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_51</name>
+      <pose>2.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_52</name>
+      <pose>3.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_53</name>
+      <pose>3.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_54</name>
+      <pose>4.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_55</name>
+      <pose>4.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_56</name>
+      <pose>5.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_57</name>
+      <pose>5.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_58</name>
+      <pose>6.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_59</name>
+      <pose>6.75 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_60</name>
+      <pose>7.25 5 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_61</name>
+      <pose>-7.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_62</name>
+      <pose>-6.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_63</name>
+      <pose>-6.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_64</name>
+      <pose>-5.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_65</name>
+      <pose>-5.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_66</name>
+      <pose>-4.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_67</name>
+      <pose>-4.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_68</name>
+      <pose>-3.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_69</name>
+      <pose>-3.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_70</name>
+      <pose>-2.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_71</name>
+      <pose>-2.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_72</name>
+      <pose>-1.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_73</name>
+      <pose>-1.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_74</name>
+      <pose>-0.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_75</name>
+      <pose>-0.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_76</name>
+      <pose>0.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_77</name>
+      <pose>0.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_78</name>
+      <pose>1.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_79</name>
+      <pose>1.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_80</name>
+      <pose>2.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_81</name>
+      <pose>2.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_82</name>
+      <pose>3.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_83</name>
+      <pose>3.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_84</name>
+      <pose>4.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_85</name>
+      <pose>4.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_86</name>
+      <pose>5.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_87</name>
+      <pose>5.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_88</name>
+      <pose>6.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_89</name>
+      <pose>6.75 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_90</name>
+      <pose>7.25 3 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_91</name>
+      <pose>-7.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_92</name>
+      <pose>-6.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_93</name>
+      <pose>-6.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_94</name>
+      <pose>-5.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_95</name>
+      <pose>-5.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_96</name>
+      <pose>-4.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_97</name>
+      <pose>-4.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_98</name>
+      <pose>-3.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_99</name>
+      <pose>-3.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_100</name>
+      <pose>-2.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_101</name>
+      <pose>-2.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_102</name>
+      <pose>-1.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_103</name>
+      <pose>-1.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_104</name>
+      <pose>-0.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_105</name>
+      <pose>-0.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_106</name>
+      <pose>0.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_107</name>
+      <pose>0.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_108</name>
+      <pose>1.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_109</name>
+      <pose>1.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_110</name>
+      <pose>2.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_111</name>
+      <pose>2.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_112</name>
+      <pose>3.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_113</name>
+      <pose>3.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_114</name>
+      <pose>4.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_115</name>
+      <pose>4.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_116</name>
+      <pose>5.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_117</name>
+      <pose>5.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_118</name>
+      <pose>6.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_119</name>
+      <pose>6.75 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_120</name>
+      <pose>7.25 1 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil_1</name>
+      <pose>2.02109 4.97565 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil_2</name>
+      <pose>-5.96373 -4.99442 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil_3</name>
+      <pose>2.01517 -5.02672 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil_4</name>
+      <pose>10.0093 4.98694 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil_5</name>
+      <pose>10.0019 -5.01108 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil_6</name>
+      <pose>9.96571 -14.9804 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil_7</name>
+      <pose>1.96758 -14.9997 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/mud_box</uri>
+      <name>soil_8</name>
+      <pose>-5.98754 -14.9417 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_1</name>
+      <pose>-7.27736 5.9644 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_2</name>
+      <pose>-6.71374 5.95393 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_3</name>
+      <pose>-6.24613 5.95807 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_4</name>
+      <pose>-5.74406 5.96226 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_5</name>
+      <pose>-5.22256 5.95755 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_6</name>
+      <pose>-4.73421 5.93552 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_7</name>
+      <pose>-4.24759 5.92913 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_8</name>
+      <pose>-3.75513 5.95538 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_9</name>
+      <pose>-3.25138 5.95882 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_10</name>
+      <pose>-2.72238 5.95377 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_11</name>
+      <pose>-2.26045 5.93321 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_12</name>
+      <pose>-1.73317 5.94472 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_13</name>
+      <pose>-1.23321 5.91405 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_14</name>
+      <pose>-0.736088 5.90271 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_15</name>
+      <pose>-0.250999 5.91428 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_16</name>
+      <pose>0.290821 5.93654 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_17</name>
+      <pose>0.767413 5.93976 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_18</name>
+      <pose>1.28396 5.95726 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_19</name>
+      <pose>1.87721 5.97411 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_20</name>
+      <pose>2.29168 5.93675 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_21</name>
+      <pose>2.7452 5.92745 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_22</name>
+      <pose>3.2551 5.9095 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_23</name>
+      <pose>3.75005 5.91015 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_24</name>
+      <pose>4.28146 5.92176 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_25</name>
+      <pose>4.7564 5.90032 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_26</name>
+      <pose>5.29623 5.91203 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_27</name>
+      <pose>5.73558 5.91323 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_28</name>
+      <pose>6.26822 5.93466 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_29</name>
+      <pose>6.75472 5.94695 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_30</name>
+      <pose>7.25611 5.89716 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_31</name>
+      <pose>7.27693 3.91689 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_32</name>
+      <pose>6.71618 3.93824 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_33</name>
+      <pose>6.23702 3.95983 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_34</name>
+      <pose>5.71399 3.95335 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_35</name>
+      <pose>5.23854 3.96054 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_36</name>
+      <pose>4.74029 3.96824 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_37</name>
+      <pose>4.23933 3.96857 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_38</name>
+      <pose>3.76544 3.97591 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_39</name>
+      <pose>3.23895 3.9581 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_40</name>
+      <pose>2.67671 3.94613 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_41</name>
+      <pose>2.17432 3.946 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_42</name>
+      <pose>1.69562 3.97068 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_43</name>
+      <pose>1.22368 3.93822 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_44</name>
+      <pose>0.726787 3.94631 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_45</name>
+      <pose>0.280955 3.94573 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_46</name>
+      <pose>-0.245168 3.93679 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_47</name>
+      <pose>-0.693771 3.95379 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_48</name>
+      <pose>-1.26266 3.90774 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_49</name>
+      <pose>-1.70832 3.87567 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_50</name>
+      <pose>-2.23485 3.93502 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_51</name>
+      <pose>-2.78142 3.94504 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_52</name>
+      <pose>-3.35993 3.95339 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_53</name>
+      <pose>-3.85421 3.96234 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_54</name>
+      <pose>-4.3067 3.95069 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_55</name>
+      <pose>-4.71666 3.97142 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_56</name>
+      <pose>-5.20355 3.93806 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_57</name>
+      <pose>-5.70223 3.93649 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_58</name>
+      <pose>-6.23526 3.93539 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_59</name>
+      <pose>-6.73708 3.94462 0 0 -0 0</pose>
+    </include>
+    <include>
+      <uri>file:///home/yash/ackerman_ws/src/ackerman_pkg/models/big_plant</uri>
+      <name>big_plant_1_60</name>
+      <pose>-7.25055 3.95376 0 0 -0 0</pose>
+    </include>
+    <light name='sun' type='directional'>
+      <pose>0 0 10 0 -0 0</pose>
+      <cast_shadows>true</cast_shadows>
+      <intensity>1</intensity>
+      <direction>-0.5 0.1 -0.9</direction>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.8 0.8 0.8 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <linear>0.01</linear>
+        <constant>0.90000000000000002</constant>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <spot>
+        <inner_angle>0</inner_angle>
+        <outer_angle>0</outer_angle>
+        <falloff>0</falloff>
+      </spot>
+    </light>
+  </world>
+</sdf>
